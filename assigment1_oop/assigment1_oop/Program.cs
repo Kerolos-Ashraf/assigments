@@ -31,12 +31,17 @@ namespace assigment1_oop
         //{
         //    public string Name { get; set; }
         //    public int Age { get; set; }
-        //    public person(string _name , int _age) 
+        //    public person(string _name, int _age)
         //    {
         //        Name = _name;
         //        Age = _age;
         //    }
-        //    public void Display()
+
+        //    public override string ToString()    //ممكن كدا 
+        //    {
+        //        return $"name: {Name} , age: {Age}";
+        //    }
+        //    public void Display()   // و ممكن كدا
         //    {
         //        Console.WriteLine($"Name: {Name}, Age: {Age}");
         //    }
@@ -45,13 +50,13 @@ namespace assigment1_oop
         #endregion
         #region Q3
         //Create an enum called "Season" with the four seasons (Spring, Summer, Autumn, Winter) as its members. Write a C# program that takes a season name as input from the user and displays the corresponding month range for that season. Note range for seasons ( spring march to may , summer june to august , autumn September to November , winter December to February)
-        //enum Season
-        //{
-        //    Spring,
-        //    Summer,
-        //    Autumn,
-        //    Winter
-        //}
+        enum Season
+        {
+            Spring,
+            Summer,
+            Autumn,
+            Winter
+        }
         #endregion
         #region Q4
         /*4- Assign the following Permissions (Read, write, Delete, Execute) in a form of Enum.
@@ -187,7 +192,7 @@ namespace assigment1_oop
         static void Main(string[] args)
         {
             #region Q1
-            //foreach (WeekDays day in Enum.GetValues(typeof(WeekDays)))      
+            //foreach (WeekDays day in Enum.GetValues(typeof(WeekDays)))
             //{
             //    Console.WriteLine(day);
             //}
@@ -195,44 +200,44 @@ namespace assigment1_oop
 
             #region Q2
             //person[] p = new person[3];
-            //p[0] = new person("Kerlos" , 25);
+            //p[0] = new person("Kerlos", 25);
             //p[1] = new person("Mena", 23);
             //p[2] = new person("Robert", 26);
 
             //foreach (person person in p)
             //{
-            //    person.Display();
+            //    Console.WriteLine(person);
             //}
             #endregion
 
             #region Q3
-            //Console.WriteLine("Enter a season");
-            //string input = Console.ReadLine();
+            Console.WriteLine("Enter a season");
+            string input = Console.ReadLine();
 
-            //bool isValid = Enum.TryParse(input, true, out Season season);
+            bool isValid = Enum.TryParse(input, true, out Season season);
 
-            //if (isValid)
-            //{
-            //    switch (season)
-            //    {
-            //        case Season.Spring:
-            //            Console.WriteLine("Spring lasts from March to May.");
-            //            break;
-            //        case Season.Summer:
-            //            Console.WriteLine("Summer lasts from June to August.");
-            //            break;
-            //        case Season.Autumn:
-            //            Console.WriteLine("Autumn lasts from September to November.");
-            //            break;
-            //        case Season.Winter:
-            //            Console.WriteLine("Winter lasts from December to February.");
-            //            break;
-            //    }
-            //}
-            //else
-            //{
-            //    Console.WriteLine("Invalid season entered.");
-            //}
+            if (isValid)
+            {
+                switch (season)
+                {
+                    case Season.Spring:
+                        Console.WriteLine("Spring lasts from March to May.");
+                        break;
+                    case Season.Summer:
+                        Console.WriteLine("Summer lasts from June to August.");
+                        break;
+                    case Season.Autumn:
+                        Console.WriteLine("Autumn lasts from September to November.");
+                        break;
+                    case Season.Winter:
+                        Console.WriteLine("Winter lasts from December to February.");
+                        break;
+                }
+            }
+            else
+            {
+                Console.WriteLine("Invalid season entered.");
+            }
 
             #endregion
 
