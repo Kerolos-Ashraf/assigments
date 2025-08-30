@@ -29,6 +29,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "assigment_advanced_c#4", "a
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EXAM_02", "EXAM_02\EXAM_02\EXAM_02.csproj", "{8483AC45-DF42-4FBA-808B-EAB09CBB6709}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "assigment_LINQ01", "assigment_LINQ01\assigment_LINQ01\assigment_LINQ01.csproj", "{ABB1E9E0-10A5-4B3E-B548-D8794C5F806D}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -87,6 +89,10 @@ Global
 		{8483AC45-DF42-4FBA-808B-EAB09CBB6709}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{8483AC45-DF42-4FBA-808B-EAB09CBB6709}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{8483AC45-DF42-4FBA-808B-EAB09CBB6709}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ABB1E9E0-10A5-4B3E-B548-D8794C5F806D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ABB1E9E0-10A5-4B3E-B548-D8794C5F806D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ABB1E9E0-10A5-4B3E-B548-D8794C5F806D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ABB1E9E0-10A5-4B3E-B548-D8794C5F806D}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
