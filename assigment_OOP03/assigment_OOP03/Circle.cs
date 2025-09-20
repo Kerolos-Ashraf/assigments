@@ -6,22 +6,22 @@ using System.Threading.Tasks;
 
 namespace assigment_OOP03
 {
-    internal class Circle : Icircle
+    //internal class Circle : Icircle
 
-    {
-        public double radius { get ; set; }
-        public double Area => Math.PI * radius * radius;
+    //{
+    //    public double radius { get ; set; }
+    //    public double Area => Math.PI * radius * radius;
 
-        public Circle(double radius)
-        {
-            this.radius = radius;
-        }
-        public void DisplayShapeInfo()
-        {
-            Console.WriteLine("Shape: Circle");
-            Console.WriteLine($"Radius: {radius}");
-            Console.WriteLine($"Area: {Area:F2}");
-            Console.WriteLine();
-        }
+    //    public Circle(double radius)
+    //    {
+    //        this.radius = radius;
+    //    }
+    //    public void DisplayShapeInfo()
+    //    {
+    //        Console.WriteLine("Shape: Circle");
+    //        Console.WriteLine($"Radius: {radius}");
+    //        Console.WriteLine($"Area: {Area:F2}");
+    //        Console.WriteLine();
+    //    }
     }
-}
+
