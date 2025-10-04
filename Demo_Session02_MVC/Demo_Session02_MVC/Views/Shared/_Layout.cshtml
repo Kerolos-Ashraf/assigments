@@ -1,0 +1,41 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <link href="~/lib/bootstrap/css/bootstrap.css" rel="stylesheet" />
+
+   
+    <title>@ViewBag.Title</title>
+
+</head>
+<body>
+    @*start header*@
+    <header>
+        <center>
+            <nav class="mt-5">
+                <a href="/Home/Index" class="btn btn-primary m-2">Home</a>
+                <a href="/Home/Privacy" class="btn btn-warning m-2">Privacy</a>
+                <a href="/Home/ContactUs" class="btn btn-success m-2">ContactUs</a>
+                <a href="/Home/AboutUs" class="btn btn-secondary m-2">AboutUs</a>
+
+                <a href="/Acount/SignIn" class="btn btn-secondary m-2">SignIn</a>
+                <a href="/Acount/Register" class="btn btn-secondary m-2">Register</a>
+            </nav>
+        </center>
+    </header>
+    @*end header*@
+    <div>
+        @RenderBody()
+    </div>
+    @*start footer*@
+    <footer>
+        <center>
+            <div>
+                <p>Copy Rights &copy; Route @DateTime.Now.Year</p>
+            </div>
+        </center>
+    </footer>
+    @*end footer*@
+</body>
+</html>
