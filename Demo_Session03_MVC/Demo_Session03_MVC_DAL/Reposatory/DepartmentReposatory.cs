@@ -7,9 +7,10 @@ using System.Threading.Tasks;
 
 namespace Demo_Session03_MVC_DAL.Reposatory
 {
-    internal class DepartmentReposatory(ApplicationDBContexts context) //High Level Model
+    public class DepartmentReposatory(ApplicationDBContext context) : IDepartmentReposatory
+    //High Level Model
     {
-        private readonly ApplicationDBContexts _contexts = context;
+        private readonly ApplicationDBContext _contexts = context;
 
         public Department? GetById(int id)
         {
@@ -17,10 +18,34 @@ namespace Demo_Session03_MVC_DAL.Reposatory
             return departmen;
         }
 
+
         //Get All Departments
+        public IEnumerable<Department> GetAll(bool withTracking = false)
+        {
+            if (withTracking) return _contexts.Departments.ToList();
+            else return _contexts.Departments.AsNoTracking().ToList();
+        }
+
         //Add Department
+
+        public int add(Department department)
+        {
+            _contexts.Departments.Add(department);
+            return _contexts.SaveChanges();
+        }
         //Update Departmnet
-        //Delete Department
+        public int update(Department department)
+        {
+            _contexts.Departments.Update(department);
+            return _contexts.SaveChanges();
+        }
+        //Remove Department
+        public int remove(Department department)
+        {
+            _contexts.Departments.Remove(department);
+            return _contexts.SaveChanges();
+        }
+
 
     }
 }

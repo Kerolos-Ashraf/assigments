@@ -9,7 +9,7 @@ namespace Demo_Session03_MVC_DAL.Models
     public class Department:BaseEntity
     {
         public string Name { get; set; } = null!;
-        public int Code { get; set; } = null!;
-        public string? Description { get; set; };
+        public int Code { get; set; } 
+        public string? Description { get; set; }
     }
 }

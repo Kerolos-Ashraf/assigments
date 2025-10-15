@@ -1,14 +1,16 @@
-﻿using Demo_Session03_MVC_BLL;
+﻿using Demo_Session03_MVC_BLL.Services;
+using Microsoft.AspNetCore.Mvc;
 namespace Demo_Session03_MVC_PL.Controllers
 {
-    public class DepartmentController
+    public class DepartmentController(IDepartmentService _departmentService) : Controller
     {
-        //DepartmentServices used across all actions
-        //EmployeeServices --> assign manager : This service needed only one action
-
-        public DepartmentController(DepartmentService department) //call service department service
+        //Get BaseUrl/Departmnets/Index
+        [HttpGet]
+        public IActionResult Index()
         {
-            
-        }// ASK CLR CREATE CREATE OBJECT FROM DEPARTMENT_SEVICE
+            var Departments=_departmentService.GetAllDepartments();
+            return View(Departments);
+        }
+
     }
 }

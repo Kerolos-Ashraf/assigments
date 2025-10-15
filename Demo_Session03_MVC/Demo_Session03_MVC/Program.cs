@@ -1,4 +1,6 @@
+using Demo_Session03_MVC_BLL.Services;
 using Demo_Session03_MVC_DAL.Data.Contexets;
+using Demo_Session03_MVC_DAL.Reposatory;
 using Microsoft.EntityFrameworkCore;
 
 namespace Demo_Session03_MVC
@@ -14,15 +16,17 @@ namespace Demo_Session03_MVC
             /*builder.Services.AddScoped<ApplicationDBContexts>();*/ //Register Service
             //Give CLR Permision to inject this service if needed
 
-            builder.Services.AddDbContext<ApplicationDBContexts>(options =>
+            builder.Services.AddDbContext<ApplicationDBContext>(options =>
             {
             //var conString = builder.Configuration["ConnectionString : DefaultConnection"];
             //var conString = builder.Configuration.GetSection("ConnectionString")["DefaultConnection"];
             var conString = builder.Configuration.GetConnectionString("DefaultConnection");
             options.UseSqlServer(conString);
 
-            }); 
+            });
 
+            builder.Services.AddScoped<IDepartmentReposatory, DepartmentReposatory>();
+            builder.Services.AddScoped<IDepartmentService, DepartmentService>();
             #endregion
 
 
